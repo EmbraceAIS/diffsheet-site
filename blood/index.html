@@ -1,26 +1,28 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Blood + Diffsheet — Blood programming language supervision</title><meta name="description" content="Blood makes agent code safer to write with typed effects; Diffsheet makes agent work safer to supervise with mandate, gates and a scoresheet.">
+<title>Blood + Diffsheet — safer to write, safer to supervise</title><meta name="description" content="Blood programming language supervision: typed effects for agent code, Diffsheet mandate and gates for agent work.">
 <link rel="canonical" href="https://diffsheet.embraisconsultancy.com/blood/">
-<meta property="og:type" content="website"><meta property="og:title" content="Blood + Diffsheet — Blood programming language supervision">
-<meta property="og:description" content="Blood makes agent code safer to write with typed effects; Diffsheet makes agent work safer to supervise with mandate, gates and a scoresheet."><meta property="og:url" content="https://diffsheet.embraisconsultancy.com/blood/">
+<meta property="og:type" content="website"><meta property="og:title" content="Blood + Diffsheet — safer to write, safer to supervise">
+<meta property="og:description" content="Blood programming language supervision: typed effects for agent code, Diffsheet mandate and gates for agent work."><meta property="og:url" content="https://diffsheet.embraisconsultancy.com/blood/">
 <meta property="og:image" content="https://diffsheet.embraisconsultancy.com/assets/og.svg">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Blood + Diffsheet — Blood programming language supervision">
-<meta name="twitter:description" content="Blood makes agent code safer to write with typed effects; Diffsheet makes agent work safer to supervise with mandate, gates and a scoresheet."><meta name="twitter:image" content="https://diffsheet.embraisconsultancy.com/assets/og.svg">
-<!-- Search Console: add google-site-verification / msvalidate.01 meta here after Sunil creates properties -->
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Blood + Diffsheet — safer to write, safer to supervise">
+<meta name="twitter:description" content="Blood programming language supervision: typed effects for agent code, Diffsheet mandate and gates for agent work.">
+<!-- Search Console / Bing verification meta placeholder -->
 <link rel="stylesheet" href="/assets/style.css"></head><body>
-<header><nav><a class="brand" href="/">Diffsheet</a><a href="/spec/">Spec</a><a href="/notation/">Notation</a><a href="/blood/">Blood + Diffsheet</a><a href="/blog/">Blog</a><a href="/faq/">FAQ</a><a href="https://github.com/EmbraceAIS/diffsheet">GitHub</a></nav></header>
-<main><h1>Blood + Diffsheet</h1><p class="lede">Blood makes agent code safer to write. Diffsheet makes agent work safer to supervise.</p>
-<p><a href="https://github.com/anomalyco/blood">Blood</a> is a new programming language designed for AI coding agents, built around explicit effects: functions declare the services they use, and undeclared access is refused. That is the same instinct Diffsheet applies one layer up — declare capabilities up front, refuse everything else.</p>
-<table><tr><th></th><th>Blood</th><th>Diffsheet</th></tr>
-<tr><td>Layer</td><td>Code the agent writes</td><td>Work the agent does</td></tr>
-<tr><td>Declaration</td><td>Effects per function</td><td>Mandate + host verb registry</td></tr>
-<tr><td>Refusal</td><td>Undeclared access doesn't compile/run</td><td>Illegal moves don't exist</td></tr>
-<tr><td>Record</td><td>Incremental checking</td><td>Hash-chained scoresheet of diffs</td></tr></table>
-<h2>The meeting point: a validator</h2><p>The repo ships a Blood-style typed-effects validator prototype: every function declares its effects, undeclared access is refused, and it validates a Diffsheet score — parse, legibility, hash chain, cumulative burn, gates on consequential moves, signatures when present.</p>
-<pre>python3 examples/blood_validator.py examples/transactional.dsheet
-# PASS — or FAIL, with the exact move that broke the rules</pre>
-<div class="box">No affiliation with Blood or Anomaly. The validator is a style-level Python prototype, not compiled Blood, and Blood itself is early pre-alpha — don't build production on it yet. The point is the shared idea, proven small.</div>
-<div class="box"><strong>Honest status.</strong> v0.1 draft. Validation so far is synthetic only; thresholds are draft starting values, not fitted constants. This is a supervision contract and reference demonstrator, not a security boundary — the host must sandbox real side effects. Not yet on PyPI; install from source.</div><p><a class="btn solid" href="https://github.com/EmbraceAIS/diffsheet">Star on GitHub</a><a class="btn" href="https://github.com/EmbraceAIS/diffsheet">Read the code</a></p></main>
-<footer>Diffsheet by Sunil Gowthem Kamaraj, Embrais · Published 31 Dec 2026 · <a href="https://github.com/EmbraceAIS/diffsheet">github.com/EmbraceAIS/diffsheet</a> · Spec CC BY 4.0, code AGPL-3.0 + commercial dual licence</footer>
+<header><div class="wrap nav"><a class="logo" href="/"><span class="mono">♟</span> Diffsheet <span class="live">LIVE</span></a>
+<nav><a href="/spec/">Spec</a><a href="/notation/">Notation</a><a href="/blood/">Blood</a><a href="/blog/">Blog</a><a href="/faq/">FAQ</a><a href="https://github.com/EmbraceAIS/diffsheet">GitHub ★</a></nav></div></header>
+<main><section><div class="wrap"><div class="kicker">Two layers, one instinct</div>
+<h1>Blood + Diffsheet</h1>
+<p class="lede"><b>Blood makes agent code safer to write. Diffsheet makes agent work safer to supervise.</b></p>
+<div class="grid">
+<div class="card"><h3>♜ Blood: declare effects</h3><p><a href="https://github.com/anomalyco/blood">Blood</a>, Anomaly's agent-native language, makes functions declare the services they use. Undeclared access is refused.</p></div>
+<div class="card"><h3>♞ Diffsheet: declare mandate</h3><p>Agents declare outcome and limits up front. Forbidden or over-budget moves are rejected before execution — illegal moves don't exist.</p></div>
+<div class="card"><h3>♟ Where they meet</h3><p>Our validator prototype is written in Blood's typed-effects style: every function declares its effects, undeclared access is refused — mandate-as-legal-moves, applied to the validator itself.</p></div>
+</div>
+<section><h2>Run the validator</h2>
+<pre>python3 examples/blood_validator.py examples/transactional.dsheet</pre>
+<p>Honest note: this is a style-level Python prototype, not compiled Blood, and Diffsheet has no affiliation with Blood or Anomaly. We just admire the instinct — and share it.</p>
+<div class="honest"><h3>Honest status</h3><p>v0.1 draft. Validation so far is synthetic only, thresholds are draft starting values, this is not a security boundary, and it is not yet on PyPI. We would rather tell you that here than have you find out later.</p></div><div class="btns"><a class="btn" href="https://github.com/EmbraceAIS/diffsheet">★ Star on GitHub</a><a class="btn ghost" href="/spec/">Read the spec</a></div></section></div></section></main>
+<footer><div class="wrap">Diffsheet by Sunil Gowthem Kamaraj, Embrais · Published 31 Dec 2026, openly rather than patent-first ·
+<a href="https://github.com/EmbraceAIS/diffsheet">github.com/EmbraceAIS/diffsheet</a> · Spec CC BY 4.0 · Code AGPL-3.0 + commercial dual licence</div></footer>
 </body></html>

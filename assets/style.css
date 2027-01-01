@@ -1,18 +1,107 @@
-:root{--bg:#0e0f11;--panel:#16181c;--line:#2a2d33;--text:#e8e6e1;--muted:#a7a49c;--accent:#c9a35c}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 Georgia,serif}
-header,footer{border-bottom:1px solid var(--line);padding:1rem}footer{border-top:1px solid var(--line);border-bottom:0;color:var(--muted);font-size:.9rem}
-nav a{color:var(--muted);text-decoration:none;margin-right:1rem;font-family:system-ui,sans-serif;font-size:.95rem}nav a:hover{color:var(--accent)}
-.brand{color:var(--text);font-weight:700;letter-spacing:.02em}
-main{max-width:820px;margin:0 auto;padding:2rem 1rem 3rem}
-h1{font-size:2.4rem;line-height:1.15;margin:.4em 0}h2{margin-top:2em}h3{margin-top:1.6em}
-a{color:var(--accent)} .lede{font-size:1.2rem;color:var(--muted)}
-.btn{display:inline-block;border:1px solid var(--accent);color:var(--accent);padding:.6rem 1.1rem;border-radius:4px;text-decoration:none;margin:.3rem .5rem .3rem 0;font-family:system-ui,sans-serif}
-.btn.solid{background:var(--accent);color:#111}
-pre{background:var(--panel);border:1px solid var(--line);padding:1rem;overflow-x:auto;font-size:.85rem;line-height:1.5}
-code{font-family:ui-monospace,Menlo,monospace}
-.box{border:1px solid var(--line);border-left:3px solid var(--accent);background:var(--panel);padding:1rem 1.2rem;margin:1.5rem 0}
-.moves{counter-reset:move;list-style:none;padding:0}.moves li{counter-increment:move;border-bottom:1px solid var(--line);padding:.7rem 0 .7rem 3rem;position:relative}
-.moves li:before{content:counter(move) ".";position:absolute;left:0;color:var(--accent);font-family:ui-monospace,monospace}
-table{border-collapse:collapse;width:100%}th,td{border:1px solid var(--line);padding:.6rem;text-align:left;vertical-align:top}
-.chip{font-family:system-ui,sans-serif;font-size:.8rem;border:1px solid var(--line);border-radius:99px;padding:.1rem .6rem}
-@media(min-width:700px){h1{font-size:3rem}header,footer{padding:1rem 2rem}}
+/* Diffsheet — earlier hybrid: Embrais heritage + Board Live.
+   Embrais identity: near-black, warm cream, taupe, hairline borders,
+   letterspaced labels, serif headlines, circled monogram.
+   Board Live: LIVE indicator, move tiles, evaluation bar, blunder alert.
+   Accent: cream/taupe, with muted violet reserved for the gate.
+   Chess board layer: checkerboard edges, coordinates, piece glyphs,
+   scoresheet ruling, board frame, captured/discarded motif. */
+:root{
+  --bg:#0c0b09; --panel:#14120e; --panel2:#1a1712;
+  --line:rgba(179,166,143,.32); --line-soft:rgba(179,166,143,.16);
+  --cream:#f2ead9; --text:#ece4d2; --taupe:#b3a68f; --muted:#a89a82;
+  --green:#6fae7e; --violet:#8b7bb8; --violet-deep:#5d4d8a;
+  --red:#c97a6e; --blue:#8aa3b8;
+  --sans:system-ui,-apple-system,'Segoe UI',Roboto,Inter,sans-serif;
+  --serif:Georgia,'Times New Roman',serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.7;font-size:16.5px}
+a{color:var(--cream);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+a:hover{text-decoration-color:var(--cream)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line-soft);z-index:5}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:14px;flex-wrap:wrap}
+.logo{display:inline-flex;align-items:center;gap:12px;color:var(--cream);font-weight:600;letter-spacing:3px;text-transform:uppercase;font-size:14px;text-decoration:none}
+.logo:hover{text-decoration:none}
+.mono{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid var(--taupe);border-radius:50%;font-size:19px;color:var(--cream);flex:none}
+.live{color:var(--green);font-size:11px;font-weight:700;letter-spacing:2.5px}
+.live::before{content:"● ";animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
+nav a{color:var(--taupe);margin-left:22px;font-size:12px;letter-spacing:2px;text-transform:uppercase;text-decoration:none}
+nav a:hover{color:var(--cream)}
+.hero{padding:88px 0 56px}
+.kicker{color:var(--taupe);font-weight:600;letter-spacing:3.5px;font-size:12px;text-transform:uppercase}
+.kicker::before{content:"";display:inline-block;width:36px;height:1px;background:var(--taupe);vertical-align:middle;margin-right:14px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,6.5vw,66px);line-height:1.12;margin:24px 0;color:var(--cream)}
+h1 em,h2 em{font-style:italic;color:var(--taupe)}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.8vw,40px);line-height:1.2;margin:0 0 16px;color:var(--cream)}
+h3{margin:0 0 8px;font-weight:600;color:var(--cream)}
+.lede{font-size:19px;color:var(--taupe);max-width:680px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:32px 0}
+.btn{background:var(--cream);color:#14120e;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;font-size:13px;padding:14px 28px;border-radius:6px;text-decoration:none;border:1px solid var(--cream)}
+.btn:hover{background:transparent;color:var(--cream)}
+.btn.ghost{background:transparent;color:var(--cream);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--cream)}
+.board{background:var(--panel);border:1px solid var(--line-soft);border-radius:8px;padding:26px;margin:40px 0}
+.board-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--taupe);font-size:12px;letter-spacing:2px;text-transform:uppercase;margin-bottom:18px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+@media(max-width:640px){.tiles{grid-template-columns:repeat(2,1fr)}}
+.tile{background:var(--panel2);border:1px solid var(--line-soft);border-radius:6px;padding:20px 12px;text-align:center;color:var(--text)}
+.tile .n{color:var(--muted);font-size:11px;letter-spacing:2px;font-weight:600}
+.tile b{display:block;margin:8px 0;font-family:var(--serif);font-weight:400;font-size:18px;color:var(--cream)}
+.tile.done{border-color:rgba(111,174,126,.45)}
+.tile.gate{background:var(--violet-deep);color:#f2ead9;border-color:var(--violet)}
+.tile.gate b{color:#fff}
+.tile.gate .n{color:#d9d0f0}
+.tile.next{opacity:.55}
+.eval{height:6px;border-radius:99px;background:rgba(242,234,217,.12);margin:22px 0 8px;overflow:hidden;position:relative}
+.eval::after{content:"";position:absolute;inset:0;width:68%;border-radius:99px;background:var(--green)}
+.eval-label{display:flex;justify-content:space-between;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+.blunder{margin-top:18px;border:1px solid rgba(201,122,110,.5);background:rgba(201,122,110,.08);border-radius:6px;padding:16px 18px;font-size:15px;color:var(--text)}
+section{padding:60px 0;border-top:1px solid var(--line-soft)}
+.hero+section,main>section:first-child{border-top:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:30px}
+.card{background:var(--panel);border:1px solid var(--line-soft);border-radius:8px;padding:26px}
+.card p{color:var(--taupe);margin:0}
+.num{color:var(--muted);font-size:12px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;display:block;margin-bottom:12px}
+pre{background:#080706;border:1px solid var(--line-soft);border-radius:6px;padding:18px;overflow:auto;font-size:13.5px;line-height:1.7;color:var(--text)}
+.chip{display:inline-block;padding:2px 11px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.5px}
+.blue{background:rgba(138,163,184,.16);color:#b9cbdc}
+.violet{background:rgba(139,123,184,.2);color:#d3c8ee}
+.red{background:rgba(201,122,110,.16);color:#e3aa9f}
+.green{background:rgba(111,174,126,.16);color:#a9d4b2}
+.honest{border:1px dashed var(--line);border-radius:8px;padding:22px 24px;background:var(--panel);margin:26px 0}
+.honest p{color:var(--taupe)}
+footer{border-top:1px solid var(--line-soft);padding:40px 0 48px;color:var(--muted);font-size:14px}
+.move{font-size:17px;margin:12px 0}
+@media(prefers-reduced-motion:reduce){.live::before{animation:none}}
+
+/* --- Chess board layer (subtle, never behind body text) --- */
+.hero{position:relative}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:16px;opacity:.35;
+  background:repeating-conic-gradient(rgba(242,234,217,.55) 0% 25%,transparent 0% 50%) 0 0/32px 32px}
+footer::before{content:"";display:block;height:14px;margin:-40px 0 32px;opacity:.3;
+  background:repeating-conic-gradient(rgba(242,234,217,.55) 0% 25%,transparent 0% 50%) 0 0/28px 28px}
+.board{position:relative;border-color:var(--line);
+  box-shadow:0 0 0 6px var(--bg),0 0 0 7px var(--line-soft),inset 0 0 0 1px var(--line-soft)}
+.board::before{content:"8\A 7\A 6\A 5\A 4\A 3\A 2\A 1";white-space:pre;position:absolute;left:8px;top:52px;
+  font-size:10px;line-height:2.1;letter-spacing:1px;color:var(--muted);opacity:.65;text-align:center}
+.board::after{content:"a    b    c    d    e    f    g    h";position:absolute;left:0;right:0;bottom:6px;
+  font-size:10px;letter-spacing:2px;color:var(--muted);opacity:.65;text-align:center}
+.board{padding-left:34px;padding-bottom:34px}
+.tile{position:relative}
+.tile:nth-child(even){background:#201b14}
+.tile.gate:nth-child(even),.tile.gate{background:var(--violet-deep)}
+.tile[data-square]::after{content:attr(data-square);position:absolute;right:8px;bottom:6px;
+  font-size:10px;letter-spacing:1.5px;color:var(--muted);text-transform:lowercase}
+.tile.gate[data-square]::after{color:#d9d0f0}
+.tile .piece{display:block;font-size:22px;line-height:1;color:var(--taupe);margin-bottom:8px}
+.tile.gate .piece{color:#f2ead9}
+.captured{margin-top:16px;padding-top:12px;border-top:1px dashed var(--line-soft);
+  color:var(--muted);font-size:13.5px;letter-spacing:.3px}
+.captured .gone{opacity:.55;text-decoration:line-through;text-decoration-thickness:1px}
+.move{border-bottom:1px solid var(--line-soft);padding:10px 2px;margin:0}
+.move:last-of-type{border-bottom:none}
+.card .num::before{content:"♟  ";color:var(--taupe)}
+h2::before{content:"♞  ";color:var(--muted);font-size:.72em;vertical-align:.12em}
+@media(max-width:640px){.board::before{display:none}.board{padding-left:20px}}
