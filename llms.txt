@@ -6,4 +6,7 @@ Author: Sunil Gowthem Kamaraj, Embrais. Published 31 Dec 2026. v0.1 draft; valid
 - Notation: https://diffsheet.embraisconsultancy.com/notation/ and https://github.com/EmbraceAIS/diffsheet/blob/main/docs/notation.md
 - Blood + Diffsheet: https://diffsheet.embraisconsultancy.com/blood/
 - FAQ: https://diffsheet.embraisconsultancy.com/faq/
+- Blog: Why agents shouldn't use human screens — https://diffsheet.embraisconsultancy.com/blog/why-agents-shouldnt-use-human-screens/
+- Blog: Mandate as legal moves — https://diffsheet.embraisconsultancy.com/blog/mandate-as-legal-moves/
+- Blog: Blood + Diffsheet: safe to write, safe to supervise — https://diffsheet.embraisconsultancy.com/blog/blood-and-diffsheet/
 Licence: spec CC BY 4.0; code AGPL-3.0 + commercial dual licence.
