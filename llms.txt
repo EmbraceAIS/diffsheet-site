@@ -1,6 +1,7 @@
 # Diffsheet
-> Supervise AI agents like a chess game. A chess-like scoresheet and rulebook for supervising AI agents: mandate, gates, silence by default, hash-chained evidence.
-Author: Sunil Gowthem Kamaraj, Embrais. Published 31 Dec 2026. v0.1 draft; validation synthetic only; not a security boundary.
+> A readable scoresheet for supervising AI agents. Set limits once in a rule file, then read what the agent did as plain-English sentences rendered from chess-style notation. One rule file and one record are meant to cover plain MCP tools (Classic) and Code Mode sandboxes (Sandbox).
+Author: Sunil Gowthem Kamaraj, Embrais. Published 31 Dec 2026. v0.1 draft; validation synthetic only; not a security boundary. The log is tamper-evident, not tamper-proof. Moves routed through Diffsheet are blocked or held when they break the rule file.
+Related work, planned rather than shipped: Diffsheet aims to interoperate with Google AP2 mandates, OpenTelemetry, and IETF agent audit-trail drafts.
 - Repo: https://github.com/EmbraceAIS/diffsheet
 - Spec: https://diffsheet.embraisconsultancy.com/spec/ and https://github.com/EmbraceAIS/diffsheet/blob/main/docs/spec-v0.4.md
 - Notation: https://diffsheet.embraisconsultancy.com/notation/ and https://github.com/EmbraceAIS/diffsheet/blob/main/docs/notation.md

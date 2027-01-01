@@ -74,6 +74,7 @@ pre{background:#080706;border:1px solid var(--line-soft);border-radius:6px;paddi
 .green{background:rgba(111,174,126,.16);color:#a9d4b2}
 .honest{border:1px dashed var(--line);border-radius:8px;padding:22px 24px;background:var(--panel);margin:26px 0}
 .honest p{color:var(--taupe)}
+.board .move{color:var(--text)}
 footer{border-top:1px solid var(--line-soft);padding:40px 0 48px;color:var(--muted);font-size:14px}
 .move{font-size:17px;margin:12px 0}
 @media(prefers-reduced-motion:reduce){.live::before{animation:none}}
