@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diffsheet spec — primitives for agent-native UI supervision</title><meta name="description" content="The Diffsheet spec: Outcome, Mandate, State, Diff, Action, Gate, Evidence — primitives and invariants for AI agent mandate gates and supervision.">
+<link rel="canonical" href="https://diffsheet.embraisconsultancy.com/spec/">
+<meta property="og:type" content="website"><meta property="og:title" content="Diffsheet spec — primitives for agent-native UI supervision">
+<meta property="og:description" content="The Diffsheet spec: Outcome, Mandate, State, Diff, Action, Gate, Evidence — primitives and invariants for AI agent mandate gates and supervision."><meta property="og:url" content="https://diffsheet.embraisconsultancy.com/spec/">
+<meta property="og:image" content="https://diffsheet.embraisconsultancy.com/assets/og.svg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Diffsheet spec — primitives for agent-native UI supervision">
+<meta name="twitter:description" content="The Diffsheet spec: Outcome, Mandate, State, Diff, Action, Gate, Evidence — primitives and invariants for AI agent mandate gates and supervision."><meta name="twitter:image" content="https://diffsheet.embraisconsultancy.com/assets/og.svg">
+<!-- Search Console: add google-site-verification / msvalidate.01 meta here after Sunil creates properties -->
+<link rel="stylesheet" href="/assets/style.css"></head><body>
+<header><nav><a class="brand" href="/">Diffsheet</a><a href="/spec/">Spec</a><a href="/notation/">Notation</a><a href="/blood/">Blood + Diffsheet</a><a href="/blog/">Blog</a><a href="/faq/">FAQ</a><a href="https://github.com/EmbraceAIS/diffsheet">GitHub</a></nav></header>
+<main><h1>The spec</h1><p class="lede">Seven primitives, one reality, two projections: structured for the agent, visual for the human, screens for neither.</p>
+<table><tr><th>Primitive</th><th>Meaning</th></tr>
+<tr><td>Outcome</td><td>Desired end state and success criteria. Versioned; partial success is legitimate.</td></tr>
+<tr><td>Mandate</td><td>Authority and bounds — budget, time, prohibitions, escalation. Nests when delegated and only narrows.</td></tr>
+<tr><td>State</td><td>Current relevant reality, with freshness, uncertainty, actor and time. Waiting is visible, not silence.</td></tr>
+<tr><td>Diff</td><td>Only what changed since last seen, by whom and why.</td></tr>
+<tr><td>Action</td><td>An available move with preconditions, predicted consequence, cost and reversibility. Numbered.</td></tr>
+<tr><td>Gate</td><td>The interruption that matters: irreversibility, high uncertainty, conflict, or out-of-mandate.</td></tr>
+<tr><td>Evidence</td><td>Provenance — what was done, source, verified versus merely claimed, and the undo path.</td></tr></table>
+<h2>Invariants that carry weight</h2><ul>
+<li>Cumulative mandate burn is tracked across moves, so many small routine actions (salami fragmentation) escalate and eventually gate.</li>
+<li>The host owns the verb registry — consequence class and effects are declared by the host, never self-classified by the agent. Unknown verbs default to gated.</li>
+<li>Actor, time, revocation and branch are attributes with invariant status: identity chain, validity horizons, kill switch, ghost variations frozen at collapse.</li>
+<li>Interruption is cost-based: alert when the expected cost of silence exceeds the cost of interrupting.</li>
+<li>Humans intervene by changing outcome or mandate, deciding a gate, correcting state, or revoking — not by doing the steps manually.</li></ul>
+<p>Full text: <a href="https://github.com/EmbraceAIS/diffsheet/blob/main/docs/spec-v0.4.md">spec v0.4 in the repo</a>.</p><div class="box"><strong>Honest status.</strong> v0.1 draft. Validation so far is synthetic only; thresholds are draft starting values, not fitted constants. This is a supervision contract and reference demonstrator, not a security boundary — the host must sandbox real side effects. Not yet on PyPI; install from source.</div><p><a class="btn solid" href="https://github.com/EmbraceAIS/diffsheet">Star on GitHub</a><a class="btn" href="https://github.com/EmbraceAIS/diffsheet">Read the code</a></p></main>
+<footer>Diffsheet by Sunil Gowthem Kamaraj, Embrais · Published 31 Dec 2026 · <a href="https://github.com/EmbraceAIS/diffsheet">github.com/EmbraceAIS/diffsheet</a> · Spec CC BY 4.0, code AGPL-3.0 + commercial dual licence</footer>
+</body></html>

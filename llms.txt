@@ -1,0 +1,9 @@
+# Diffsheet
+> Supervise AI agents like a chess game. A chess-like scoresheet and rulebook for supervising AI agents: mandate, gates, silence by default, hash-chained evidence.
+Author: Sunil Gowthem Kamaraj, Embrais. Published 31 Dec 2026. v0.1 draft; validation synthetic only; not a security boundary.
+- Repo: https://github.com/EmbraceAIS/diffsheet
+- Spec: https://diffsheet.embraisconsultancy.com/spec/ and https://github.com/EmbraceAIS/diffsheet/blob/main/docs/spec-v0.4.md
+- Notation: https://diffsheet.embraisconsultancy.com/notation/ and https://github.com/EmbraceAIS/diffsheet/blob/main/docs/notation.md
+- Blood + Diffsheet: https://diffsheet.embraisconsultancy.com/blood/
+- FAQ: https://diffsheet.embraisconsultancy.com/faq/
+Licence: spec CC BY 4.0; code AGPL-3.0 + commercial dual licence.
