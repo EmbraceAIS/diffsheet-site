@@ -1,32 +1,37 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Diffsheet Spec — mandate, gates and evidence for AI agents</title><meta name="description" content="The Diffsheet rulebook: Outcome, Mandate, State, Diff, Action, Gate, Evidence — agent-native UI primitives for supervising AI agents.">
+<title>Diffsheet Spec — the rule file behind the scoresheet</title><meta name="description" content="The Diffsheet rule file: Outcome, Mandate, State, Diff, Action, Gate, Evidence — limits and a readable record for supervising AI agents.">
 <link rel="canonical" href="https://diffsheet.embraisconsultancy.com/spec/">
-<meta property="og:type" content="website"><meta property="og:title" content="Diffsheet Spec — mandate, gates and evidence for AI agents">
-<meta property="og:description" content="The Diffsheet rulebook: Outcome, Mandate, State, Diff, Action, Gate, Evidence — agent-native UI primitives for supervising AI agents."><meta property="og:url" content="https://diffsheet.embraisconsultancy.com/spec/">
-<meta property="og:image" content="https://diffsheet.embraisconsultancy.com/assets/og.svg">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Diffsheet Spec — mandate, gates and evidence for AI agents">
-<meta name="twitter:description" content="The Diffsheet rulebook: Outcome, Mandate, State, Diff, Action, Gate, Evidence — agent-native UI primitives for supervising AI agents.">
+<meta property="og:type" content="website"><meta property="og:title" content="Diffsheet Spec — the rule file behind the scoresheet">
+<meta property="og:description" content="The Diffsheet rule file: Outcome, Mandate, State, Diff, Action, Gate, Evidence — limits and a readable record for supervising AI agents."><meta property="og:url" content="https://diffsheet.embraisconsultancy.com/spec/">
+<meta property="og:image" content="https://diffsheet.embraisconsultancy.com/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="Diffsheet — a readable scoresheet for supervising AI agents">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Diffsheet Spec — the rule file behind the scoresheet">
+<meta name="twitter:description" content="The Diffsheet rule file: Outcome, Mandate, State, Diff, Action, Gate, Evidence — limits and a readable record for supervising AI agents.">
+<meta name="twitter:image" content="https://diffsheet.embraisconsultancy.com/assets/og.png">
 <!-- Search Console / Bing verification meta placeholder -->
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/style.css"></head><body>
 <header><div class="wrap nav"><a class="logo" href="/"><span class="mono">♟</span> Diffsheet <span class="live">LIVE</span></a>
-<nav><a href="/spec/">Spec</a><a href="/notation/">Notation</a><a href="/blood/">Blood</a><a href="/blog/">Blog</a><a href="/faq/">FAQ</a><a href="https://github.com/EmbraceAIS/diffsheet">GitHub ★</a></nav></div></header>
-<main><section><div class="wrap"><div class="kicker">The rulebook</div>
-<h1>Seven pieces. <em>One calm game.</em></h1><p class="lede">Everything an agent does, expressed in seven primitives — no screens, no menus, no noise.</p>
+<nav><a href="/spec/">Spec</a><a href="/notation/">Notation</a><a href="/blood/" title="Blood: typed effects for agent-written code">Blood</a><a href="/blog/">Blog</a><a href="/faq/">FAQ</a><a href="https://github.com/EmbraceAIS/diffsheet">GitHub ★</a></nav></div></header>
+<main><section><div class="wrap"><div class="kicker">The rule file</div>
+<h1>Seven pieces. <em>One readable job.</em></h1><p class="lede">One rule file describes the limits. The same seven pieces also describe the record you read afterwards.</p>
 <div class="grid">
 <div class="card"><h3>♔ Outcome</h3><p>What “done” looks like, versioned. Partial success is a legitimate result, not a failure to hide.</p></div>
-<div class="card"><h3>♕ Mandate</h3><p>Your limits: budget, time, prohibitions, escalation. Delegated mandates only ever narrow.</p></div>
-<div class="card"><h3>♖ State</h3><p>Reality right now — with freshness and uncertainty attached, never faked.</p></div>
-<div class="card"><h3>♗ Diff</h3><p>Only what changed, by whom, and why. Never re-read the whole board.</p></div>
-<div class="card"><h3>♘ Action</h3><p>Numbered legal moves with predicted consequence, cost and reversibility.</p></div>
-<div class="card"><h3>♙ Gate</h3><p>The one interruption that matters: irreversible, uncertain, or out of mandate.</p></div>
-<div class="card"><h3>♟ Evidence</h3><p>Verified vs merely claimed, kept apart. Provenance you can replay.</p></div>
+<div class="card"><h3>♕ Mandate</h3><p>Your limits: budget, time, prohibitions, escalation. A delegated mandate is meant to stay inside the one above it.</p></div>
+<div class="card"><h3>♖ State</h3><p>Reality right now — with freshness and uncertainty attached, and stale facts marked rather than treated as current.</p></div>
+<div class="card"><h3>♗ Diff</h3><p>What changed, by whom, and why. The scoresheet records the change, not a fresh screenshot of the whole job.</p></div>
+<div class="card"><h3>♘ Action</h3><p>Numbered moves with predicted consequence, cost and reversibility. Moves routed through Diffsheet are checked against the rule file.</p></div>
+<div class="card"><h3>♙ Gate</h3><p>A pause for a person: irreversible, uncertain, or outside the mandate. The move is held until someone decides.</p></div>
+<div class="card"><h3>♟ Evidence</h3><p>Verified vs merely claimed, kept apart. The hash-chained record is tamper-evident, so a later edit can be detected.</p></div>
 </div>
-<section><h2>Rules that protect your attention</h2>
-<p class="move">Silence by default — alert only when the expected cost of silence beats the cost of interrupting you.</p>
-<p class="move">Cumulative budget burn — many small buys can't salami-slice past your limit.</p>
-<p class="move">Host verb registry — the host declares each verb's consequence class; the agent cannot classify itself.</p>
-<p class="move">Kill switch always within reach; revocation is recorded as evidence.</p>
+<section><h2>Rules that keep the record readable</h2>
+<p class="move">Quiet by default — interrupt when a move is irreversible, uncertain, or outside the limits you set.</p>
+<p class="move">Cumulative budget burn — many small buys routed through Diffsheet still count toward the same limit.</p>
+<p class="move">Host verb registry — the host declares each verb's consequence class; the agent's own label is advisory.</p>
+<p class="move">Kill switch within reach; revocation is recorded as evidence.</p>
+<p class="move">Classic and Sandbox — the same rule file and the same record are meant to cover plain MCP tools and Code Mode sandboxes.</p>
 <p><a href="https://github.com/EmbraceAIS/diffsheet/blob/main/docs/spec-v0.4.md">Full spec v0.4 in the repo →</a></p><div class="honest"><h3>Honest status</h3><p>v0.1 draft. Validation so far is synthetic only, thresholds are draft starting values, this is not a security boundary, and it is not yet on PyPI. We would rather tell you that here than have you find out later.</p></div><div class="btns"><a class="btn" href="https://github.com/EmbraceAIS/diffsheet">★ Star on GitHub</a><a class="btn ghost" href="/spec/">Read the spec</a></div></section></div></section></main>
 <footer><div class="wrap">Diffsheet by Sunil Gowthem Kamaraj, Embrais · Published 31 Dec 2026, openly rather than patent-first ·
 <a href="https://github.com/EmbraceAIS/diffsheet">github.com/EmbraceAIS/diffsheet</a> · Spec CC BY 4.0 · Code AGPL-3.0 + commercial dual licence</div></footer>

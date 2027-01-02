@@ -1,19 +1,23 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Diffsheet Notation — an agent audit scoresheet</title><meta name="description" content="Diffsheet notation: one compact hash-chained line per agent move, rendered for humans as sentences with colour chips.">
+<title>Diffsheet Notation — chess-style lines, plain-English sentences</title><meta name="description" content="Diffsheet notation: one compact, tamper-evident line per agent move, rendered for people as plain-English sentences with colour chips.">
 <link rel="canonical" href="https://diffsheet.embraisconsultancy.com/notation/">
-<meta property="og:type" content="website"><meta property="og:title" content="Diffsheet Notation — an agent audit scoresheet">
-<meta property="og:description" content="Diffsheet notation: one compact hash-chained line per agent move, rendered for humans as sentences with colour chips."><meta property="og:url" content="https://diffsheet.embraisconsultancy.com/notation/">
-<meta property="og:image" content="https://diffsheet.embraisconsultancy.com/assets/og.svg">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Diffsheet Notation — an agent audit scoresheet">
-<meta name="twitter:description" content="Diffsheet notation: one compact hash-chained line per agent move, rendered for humans as sentences with colour chips.">
+<meta property="og:type" content="website"><meta property="og:title" content="Diffsheet Notation — chess-style lines, plain-English sentences">
+<meta property="og:description" content="Diffsheet notation: one compact, tamper-evident line per agent move, rendered for people as plain-English sentences with colour chips."><meta property="og:url" content="https://diffsheet.embraisconsultancy.com/notation/">
+<meta property="og:image" content="https://diffsheet.embraisconsultancy.com/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="Diffsheet — a readable scoresheet for supervising AI agents">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Diffsheet Notation — chess-style lines, plain-English sentences">
+<meta name="twitter:description" content="Diffsheet notation: one compact, tamper-evident line per agent move, rendered for people as plain-English sentences with colour chips.">
+<meta name="twitter:image" content="https://diffsheet.embraisconsultancy.com/assets/og.png">
 <!-- Search Console / Bing verification meta placeholder -->
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/style.css"></head><body>
 <header><div class="wrap nav"><a class="logo" href="/"><span class="mono">♟</span> Diffsheet <span class="live">LIVE</span></a>
-<nav><a href="/spec/">Spec</a><a href="/notation/">Notation</a><a href="/blood/">Blood</a><a href="/blog/">Blog</a><a href="/faq/">FAQ</a><a href="https://github.com/EmbraceAIS/diffsheet">GitHub ★</a></nav></div></header>
+<nav><a href="/spec/">Spec</a><a href="/notation/">Notation</a><a href="/blood/" title="Blood: typed effects for agent-written code">Blood</a><a href="/blog/">Blog</a><a href="/faq/">FAQ</a><a href="https://github.com/EmbraceAIS/diffsheet">GitHub ★</a></nav></div></header>
 <main><section><div class="wrap"><div class="kicker">The scoresheet</div>
-<h1>Humans read sentences.<br><em>Machines keep score.</em></h1>
-<p class="lede">You never read raw notation. Every move renders as a plain sentence with colour chips — generated from the same record, so the two can never disagree. Tap to audit.</p>
+<h1>Read the sentences.<br><em>Keep the chess-style lines.</em></h1>
+<p class="lede">People read plain-English sentences with colour chips. The compact notation stays underneath, generated from the same record, so the sentence and the line describe the same move. Tap to audit.</p>
 <div class="board"><div class="board-head"><span>What you see</span><span class="live">LIVE</span></div>
 <p class="move">1. Agent requested quotes. <span class="chip blue">routine</span></p>
 <p class="move">2. Agent received quotes, best ₹46,000. <span class="chip green">verified</span></p>
@@ -21,7 +25,7 @@
 <p class="move">4. Agent paid the deposit — approved by you, verified by bank. <span class="chip red">irreversible</span></p></div>
 <h2>Underneath, one line per move</h2>
 <pre>4. ag[9]pay-deposit+ amount=21000 c2 B49% G3s=ok:hu ev:bank ^d19c12</pre>
-<p>Compact, hash-chained, signable, replayable. A whole job in roughly 170 tokens where equivalent JSON takes about 544 (characters measured, tokens approximated). Unknown fields are parse errors — no covert channels in the scoresheet.</p>
+<p>Compact, hash-chained, and replayable. The chain makes later edits detectable: tamper-evident, not tamper-proof. Optional line signatures in v0.1 are shared-secret checks, not proof of who wrote the line. A full job log is roughly 20x smaller than sending screenshots (measured on the demo purchase task). Unknown fields are parse errors.</p>
 <p><a href="https://github.com/EmbraceAIS/diffsheet/blob/main/docs/notation.md">Notation grammar in the repo →</a></p><div class="honest"><h3>Honest status</h3><p>v0.1 draft. Validation so far is synthetic only, thresholds are draft starting values, this is not a security boundary, and it is not yet on PyPI. We would rather tell you that here than have you find out later.</p></div><div class="btns"><a class="btn" href="https://github.com/EmbraceAIS/diffsheet">★ Star on GitHub</a><a class="btn ghost" href="/spec/">Read the spec</a></div></div></section></main>
 <footer><div class="wrap">Diffsheet by Sunil Gowthem Kamaraj, Embrais · Published 31 Dec 2026, openly rather than patent-first ·
 <a href="https://github.com/EmbraceAIS/diffsheet">github.com/EmbraceAIS/diffsheet</a> · Spec CC BY 4.0 · Code AGPL-3.0 + commercial dual licence</div></footer>

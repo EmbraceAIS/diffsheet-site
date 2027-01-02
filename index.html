@@ -1,22 +1,26 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Diffsheet — Supervise AI agents like a chess game</title><meta name="description" content="Watch the game, make the calls that matter. Diffsheet: mandate, gates and a chess-like scoresheet so AI agents work silently inside your limits and only interrupt when it matters.">
+<title>Diffsheet — a readable scoresheet for supervising AI agents</title><meta name="description" content="A simple, readable way for small teams to set limits on an AI agent once and see exactly what it did. Chess-style notation renders as plain-English sentences.">
 <link rel="canonical" href="https://diffsheet.embraisconsultancy.com/">
-<meta property="og:type" content="website"><meta property="og:title" content="Diffsheet — Supervise AI agents like a chess game">
-<meta property="og:description" content="Watch the game, make the calls that matter. Diffsheet: mandate, gates and a chess-like scoresheet so AI agents work silently inside your limits and only interrupt when it matters."><meta property="og:url" content="https://diffsheet.embraisconsultancy.com/">
-<meta property="og:image" content="https://diffsheet.embraisconsultancy.com/assets/og.svg">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Diffsheet — Supervise AI agents like a chess game">
-<meta name="twitter:description" content="Watch the game, make the calls that matter. Diffsheet: mandate, gates and a chess-like scoresheet so AI agents work silently inside your limits and only interrupt when it matters.">
+<meta property="og:type" content="website"><meta property="og:title" content="Diffsheet — a readable scoresheet for supervising AI agents">
+<meta property="og:description" content="A simple, readable way for small teams to set limits on an AI agent once and see exactly what it did. Chess-style notation renders as plain-English sentences."><meta property="og:url" content="https://diffsheet.embraisconsultancy.com/">
+<meta property="og:image" content="https://diffsheet.embraisconsultancy.com/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="Diffsheet — a readable scoresheet for supervising AI agents">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Diffsheet — a readable scoresheet for supervising AI agents">
+<meta name="twitter:description" content="A simple, readable way for small teams to set limits on an AI agent once and see exactly what it did. Chess-style notation renders as plain-English sentences.">
+<meta name="twitter:image" content="https://diffsheet.embraisconsultancy.com/assets/og.png">
 <!-- Search Console / Bing verification meta placeholder -->
-<link rel="stylesheet" href="/assets/style.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Diffsheet","description":"Supervise AI agents like a chess game — mandate, gates and a chess-like scoresheet.","codeRepository":"https://github.com/EmbraceAIS/diffsheet","programmingLanguage":"Python","author":{"@type":"Person","name":"Sunil Gowthem Kamaraj"},"license":"https://www.gnu.org/licenses/agpl-3.0.html"}</script></head><body>
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/style.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"Diffsheet","description":"A readable scoresheet for supervising AI agents: set limits once, then read what the agent did in plain English.","codeRepository":"https://github.com/EmbraceAIS/diffsheet","programmingLanguage":"Python","author":{"@type":"Person","name":"Sunil Gowthem Kamaraj"},"license":"https://www.gnu.org/licenses/agpl-3.0.html"}</script></head><body>
 <header><div class="wrap nav"><a class="logo" href="/"><span class="mono">♟</span> Diffsheet <span class="live">LIVE</span></a>
-<nav><a href="/spec/">Spec</a><a href="/notation/">Notation</a><a href="/blood/">Blood</a><a href="/blog/">Blog</a><a href="/faq/">FAQ</a><a href="https://github.com/EmbraceAIS/diffsheet">GitHub ★</a></nav></div></header>
+<nav><a href="/spec/">Spec</a><a href="/notation/">Notation</a><a href="/blood/" title="Blood: typed effects for agent-written code">Blood</a><a href="/blog/">Blog</a><a href="/faq/">FAQ</a><a href="https://github.com/EmbraceAIS/diffsheet">GitHub ★</a></nav></div></header>
 <main>
 <div class="hero"><div class="wrap">
-<div class="kicker">Supervise AI agents like a chess game</div>
-<h1>Watch the game.<br><em>Make the calls that matter.</em></h1>
-<p class="lede">Your AI agent works quietly inside limits you set. No spam, no screen-watching, no surprises — it only taps your shoulder when a move can't be undone.</p>
-<div class="btns"><a class="btn" href="https://github.com/EmbraceAIS/diffsheet">★ Star on GitHub</a><a class="btn ghost" href="/spec/">Read the spec</a></div>
+<div class="kicker">A readable scoresheet for supervising agents</div>
+<h1>Set the limits once.<br><em>Read exactly what it did.</em></h1>
+<p class="lede">Diffsheet is a simple way for small teams, including people who do not write code, to set limits on an AI agent and then read the job in plain English. Chess-style notation stays underneath. Each line renders as a sentence.</p>
+<div class="btns"><a class="btn" href="https://github.com/EmbraceAIS/diffsheet">★ Star on GitHub</a><a class="btn ghost" href="/notation/">See the scoresheet</a></div>
 <div class="board"><div class="board-head"><span>♟ Equipment booked by Friday · budget ₹50,000</span><span class="live">LIVE</span></div>
 <div class="tiles">
 <div class="tile done" data-square="e2"><span class="piece">♟</span><span class="n">MOVE 1 · e2</span><b>Quotes gathered</b><span class="chip green">verified</span></div>
@@ -25,25 +29,44 @@
 <div class="tile next" data-square="e8"><span class="piece">♜</span><span class="n">MOVE 4 · e8</span><b>Delivered</b>1–0</div></div>
 <div class="captured">Captured / discarded branches: <span class="gone">♟ backup vendor · 12%</span> <span class="gone">♟ second quote · expired</span> — faded, still readable in the scoresheet.</div>
 <div class="eval"></div><div class="eval-label"><span>Evaluation: on track</span><span>budget used 49%</span></div>
-<div class="blunder">⚠ <b>Blunder alert:</b> a tiny move with huge consequences never slips past quietly. Small diff, big impact — that's exactly when Diffsheet stops and asks.</div>
+<div class="blunder">⚠ <b>Held for review:</b> a small move with a large consequence is paused so a person can decide. Small diff, big impact — that is when Diffsheet stops and asks.</div>
 </div></div></div>
-<section><div class="wrap"><h2>Agents shouldn't use human screens. Humans shouldn't babysit agents.</h2>
-<p class="lede">Today's agents click through menus built for your eyes, burning tokens on screenshots. You get pinged for trivia while the one irreversible move slides by. Diffsheet flips it.</p>
+<section><div class="wrap"><h2>Chess-style lines. Plain-English sentences.</h2>
+<p class="lede">You read the job as sentences. The compact notation stays underneath, generated from the same record.</p>
+<div class="board"><div class="board-head"><span>What you see</span><span class="live">LIVE</span></div>
+<p class="move">1. Agent requested quotes. <span class="chip blue">routine</span></p>
+<p class="move">2. Agent received quotes, best ₹46,000. <span class="chip green">verified</span></p>
+<p class="move">3. Agent held the slot. <span class="chip violet">material · 68% likely</span></p>
+<p class="move">4. Agent asked to pay the deposit — held for your call. <span class="chip red">needs approval</span></p></div>
+<pre>4. ag[9]pay-deposit+ amount=21000 c2 B49% G3s=ok:hu ev:bank ^d19c12</pre>
+</div></section>
+<section><div class="wrap"><h2>One rule file. One record you can read.</h2>
+<p class="lede">Write the limits once. Diffsheet keeps one rule file for the job and one record of what happened. The same pair is meant to cover plain MCP tools (Classic) and Code Mode sandboxes (Sandbox).</p>
 <div class="grid">
-<div class="card"><span class="num">1 · Set the mandate</span><h3>Limits, once</h3><p>Outcome, budget, deadline, what's forbidden, what needs your approval. Illegal moves don't get warnings — they don't exist.</p></div>
-<div class="card"><span class="num">2 · Enjoy the silence</span><h3>Routine stays routine</h3><p>Quotes, bookings, follow-ups happen without disturbing you. Silence means it's working.</p></div>
-<div class="card"><span class="num">3 · Make the call</span><h3>One gate, one tap</h3><p>Paying, sending, deleting — irreversible moves pause at a gate card. Approve, with a 3-second cancel window.</p></div>
-<div class="card"><span class="num">4 · Replay anything</span><h3>Every move recorded</h3><p>A chess scoresheet for agent work: compact, hash-chained, signed. Tap any sentence to see the evidence underneath.</p></div>
+<div class="card"><span class="num">1 · Set the limits</span><h3>One rule file</h3><p>Outcome, budget, deadline, what is forbidden, and what needs a person. Moves routed through Diffsheet that break those limits are blocked or held.</p></div>
+<div class="card"><span class="num">2 · Let routine run</span><h3>Quiet unless it matters</h3><p>Quotes, bookings, and follow-ups can proceed without a ping. Paying, sending, or deleting can pause at a gate for a yes or no.</p></div>
+<div class="card"><span class="num">3 · Read the job</span><h3>Sentences, not a log dump</h3><p>Each move renders as a plain-English sentence with a colour chip. Tap through when you want the chess-style line underneath.</p></div>
+<div class="card"><span class="num">4 · Check the record</span><h3>Tamper-evident log</h3><p>The record is hash-chained so a later edit is detectable. That is tamper-evident, not tamper-proof. The host still owns real enforcement.</p></div>
 </div></div></section>
-<section><div class="wrap"><h2>Try it in two minutes</h2>
+<section><div class="wrap"><h2>Classic and Sandbox, same sheet</h2>
+<div class="grid">
+<div class="card"><h3>Classic</h3><p>The agent calls plain MCP tools. Diffsheet checks each proposed move against the rule file and writes it to the same record.</p></div>
+<div class="card"><h3>Sandbox</h3><p>The agent works in a Code Mode sandbox. The same rule file and the same record still describe what it was allowed to do and what it did.</p></div>
+</div>
+<p>v0.1 ships the reference runtime and demo. Classic and Sandbox are the two shapes this scoresheet is built to cover.</p>
+</div></section>
+<section><div class="wrap"><h2>Try the demo</h2>
 <pre>git clone https://github.com/EmbraceAIS/diffsheet
 cd diffsheet
-python3 examples/demo.py   # watch the gate pause the deposit
+python3 examples/demo.py   # watch the gate hold the deposit
 python3 -m unittest discover -s tests   # 46 tests</pre>
 <p>Or paste this into your coding agent: <em>“Read SKILL.md in the Diffsheet repo and add Diffsheet supervision to my project.”</em></p>
-<div class="honest"><h3>Honest status</h3><p>v0.1 draft. Validation so far is synthetic only, thresholds are draft starting values, this is not a security boundary, and it is not yet on PyPI. We would rather tell you that here than have you find out later.</p></div></div></section>
+<div class="honest"><h3>Honest status</h3><p>v0.1 draft. Validation so far is synthetic only, thresholds are draft starting values, this is not a security boundary, and it is not yet on PyPI. Moves are blocked or held only when they are routed through Diffsheet. We would rather tell you that here than have you find out later.</p></div></div></section>
+<section><div class="wrap"><h2>Works with related work</h2>
+<p class="lede">Diffsheet aims to interoperate with existing efforts rather than replace them. Planned, not shipped: reading and writing alongside Google AP2 mandates, carrying records in OpenTelemetry traces, and mapping to IETF agent audit-trail drafts. No integration with those projects exists yet.</p>
+</div></section>
 <section><div class="wrap"><div class="card"><h2>Blood + Diffsheet</h2>
-<p><b>Blood makes agent code safer to write. Diffsheet makes agent work safer to supervise.</b> Same instinct — declare capabilities up front, refuse everything else. <a href="/blood/">See how they meet →</a></p></div>
+<p><b>Blood makes agent code safer to write. Diffsheet makes agent work easier to supervise.</b> Same instinct — declare capabilities up front, then refuse or hold what was not allowed. <a href="/blood/">See how they meet →</a></p></div>
 <div class="btns"><a class="btn" href="https://github.com/EmbraceAIS/diffsheet">★ Star on GitHub</a><a class="btn ghost" href="/spec/">Read the spec</a></div></div></section>
 </main>
 <footer><div class="wrap">Diffsheet by Sunil Gowthem Kamaraj, Embrais · Published 31 Dec 2026, openly rather than patent-first ·
